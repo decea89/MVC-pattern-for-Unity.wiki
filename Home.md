@@ -7,4 +7,4 @@ The **.unitypackage** contains the next content:
 
 * _MVC_CoreScripts_ folder : it has the MVC pattern scripts. The core of the whole pattern.
 * _UsageSampleScripts_ folder : it has the scripts of a certain component accross the MVC pattern.
-* _MVC_sample_ Unity scene : it is the main scene, which will reproduce the whole behavior. See how it is built for a better understanding.
+* _MVC_sample_ Unity scene : it is the main scene, which will reproduce the whole behavior. See how it is built for a better understanding. Every component across the whole project should follow the workflow that _SampleComponent_ follows here (for example a Player, Camera, SceneLoader, etc..)
